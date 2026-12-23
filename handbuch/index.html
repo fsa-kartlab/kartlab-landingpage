@@ -93,6 +93,7 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;color:#d5deec
 .sw{margin:0;padding:0;list-style:none}.sw li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #33435f}.sw li:first-child{border:0;padding-top:0}
 .sw i{width:52px;height:30px;border-radius:15px;background:#44536d;position:relative;margin-top:2px}.sw i::after{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#fff;left:3px;top:3px}
 .sw b{font-size:18px}.sw span{display:block;color:#b9c5d9;font-size:16px}
+.tag,.b{display:inline-block;background:var(--lila);color:#fff;font-weight:600;border-radius:6px;white-space:nowrap}.tag{font-size:14px;padding:4px 10px;margin-bottom:12px}.b{font-size:13px;padding:0 7px;border-radius:5px;margin-left:4px}
 /* Video */
 .vid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(32px,6vw,88px);align-items:center}.vid video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000}
 /* Liste */
@@ -120,6 +121,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 .top{padding-bottom:clamp(48px,6vw,80px)}.top h1{font-size:clamp(40px,6vw,72px);max-width:13em}
 .plan{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}
 .plan a{display:block;padding:14px 0;border-top:1px solid #44536d;text-decoration:none;min-height:48px}.plan a:hover{border-color:var(--or);color:#ff9a55}.plan b{display:block;font:600 17px Saira,sans-serif;color:#ff9a55}
+.hinweis{margin-top:24px;color:#fff}
 .kap{display:grid;grid-template-columns:130px minmax(0,1fr) 280px;gap:clamp(24px,4vw,56px);padding:clamp(48px,6vw,80px) 0;border-top:1px solid #cdd6e3;align-items:start}.kap:first-child{border:0}
 .kap .uhr{font:700 34px/1.1 Saira,sans-serif;color:var(--ord)}
 .kap h2{font-size:clamp(28px,3.4vw,38px)}.kap p{margin-top:16px}.kap h2+p{font-size:19px}
@@ -141,6 +143,7 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
 <section class="band navy top"><div class="in">
   <h1>Ein Tag an der Strecke</h1>
   <p class="lead">Das ist das KartLab-Handbuch. Niemand liest gern Handbücher, deshalb erzählt dieses hier einfach einen Trainingstag. In etwa fünf Minuten bist du durch und kennst die App.</p>
+  <p class="hinweis"><span class="b">bald</span> Das Handbuch beschreibt schon die nächste Version. Was so markiert ist, kommt mit dem nächsten Update in den Play Store.</p>
   <ol class="plan">
     <li><a href="#vorabend"><b>Vorabend</b>Einmal einrichten</a></li>
     <li><a href="#ankunft"><b>8:30</b>Ankommen</a></li>
@@ -160,7 +163,7 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
   <div class="uhr">Vorabend</div>
   <div><h2>Einmal einrichten, dann nie wieder tippen</h2>
     <p>Klasse, Motor und Gewicht ändern sich selten. Also trägst du sie genau einmal ein.</p>
-    <ol><li>Tippe oben rechts auf das Zahnrad.</li><li>Öffne „Grundeinstellung“ und füll aus, was bei dir immer gleich ist.</li><li>Trag deinen Namen als Fahrer ein und tippe auf „Speichern“.</li></ol>
+    <ol><li>Tippe oben rechts auf das Zahnrad.</li><li>Öffne „Grundeinstellung“ <span class="b">bald</span> und füll aus, was bei dir immer gleich ist.</li><li>Trag deinen Namen als Fahrer ein und tippe auf „Speichern“.</li></ol>
     <p>Ab jetzt übernimmt jede neue Session diese Werte. Ändern kannst du sie dort trotzdem jederzeit.</p>
     <p class="tip">Du brauchst nicht alle Felder? In der Session steht neben jedem Feld ein Stern. Tipp die an, die du wirklich nutzt, und schalte auf „Meine Felder“. Der Rest ist dann aus dem Weg.</p></div>
 </section>
@@ -177,7 +180,7 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
 <section class="kap" id="box">
   <div class="uhr">9:30</div>
   <div><h2>Das Kart steht auf dem Bock, das Setup in der Skizze</h2>
-    <p>Unter „Auf einen Blick“ siehst du dein Kart von oben. Tipp auf den Reifen, die Düse oder die Übersetzung und trag den Wert genau dort ein, wo er am Kart sitzt.</p>
+    <p>Unter „Auf einen Blick“ siehst du dein Kart von oben. Tipp auf den Reifen, die Düse oder die Übersetzung und trag den Wert genau dort ein, wo er am Kart sitzt. <span class="b">bald</span></p>
     <p>Beim Luftdruck hilft der Kaltdruck-Rechner in der Gruppe Reifen. Du gibst den Druck vor, den du warm haben willst. KartLab schaut, wie stark deine Reifen in früheren Sessions gestiegen sind, und schlägt den Kaltdruck für jedes Rad vor. Zwei Sessions mit kaltem und warmem Druck genügen ihm zum Start.</p>
     <p class="tip">Die „Checkliste vor dem Start“ ist nicht spannend. Eine lose Radmutter schon. Die Punkte kannst du an dein Kart anpassen.</p></div>
   <figure class="bild"><img src="../img/skizze.webp" width="600" height="1062" alt="App-Bild: Kart von oben mit Luftdruck, Reifentemperatur, Sturz, Spur und Übersetzung"><figcaption>Jeder Wert steht dort, wo er am Kart hingehört.</figcaption></figure>
@@ -189,7 +192,7 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
     <p>Wer am Zaun steht, öffnet die Stoppuhr und tippt auf START. Bei jeder Zieldurchfahrt einmal auf die Kachel des Fahrers tippen, fertig. Bis zu drei Fahrer laufen gleichzeitig.</p>
     <ul><li><b>Lila</b> ist die schnellste Runde von allen.</li><li><b>Grün</b> ist die beste eigene Runde eines Fahrers.</li></ul>
     <p>Den Blick lieber auf der Strecke lassen? Schalte die Lautstärketasten als Rundentaste ein: Lauter stoppt Fahrer 1, leiser Fahrer 2.</p>
-    <p class="tip">Zweimal aus Versehen getippt? Halb so wild. Runden unter 30 Sekunden zählen nicht als Bestzeit, außer die Strecke ist wirklich so kurz.</p></div>
+    <p class="tip">Zweimal aus Versehen getippt? Halb so wild. Runden unter 30 Sekunden zählen nicht als Bestzeit, außer die Strecke ist wirklich so kurz. <span class="b">bald</span></p></div>
   <figure class="bild"><img src="../img/stoppuhr.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Stoppuhr mit zwei Fahrern, Max und Leon"><figcaption>Max führt, Leon ist zwei Zehntel dahinter.</figcaption></figure>
 </section>
 
@@ -197,7 +200,7 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
   <div class="uhr">10:15</div>
   <div><h2>Zwei Minuten, die später Gold wert sind</h2>
     <p>Jetzt sind die Reifen warm und die Eindrücke frisch. Beides hält nicht lange.</p>
-    <ol><li>Warmen Luftdruck und Reifentemperatur eintragen.</li><li>Unter „Notizen / Fazit“ in einem Satz festhalten, wie sich das Kart angefühlt hat.</li><li>Auf „Turn beenden“ tippen.</li></ol>
+    <ol><li>Warmen Luftdruck und Reifentemperatur eintragen.</li><li>Unter „Notizen / Fazit“ in einem Satz festhalten, wie sich das Kart angefühlt hat.</li><li>Auf „Turn beenden“ tippen. <span class="b">bald</span></li></ol>
     <p>Der nächste Turn startet mit demselben Setup, und die Reifenrunden zählt KartLab weiter. Du änderst nur noch das, was du am Kart änderst.</p>
     <p class="tip">Nur eine Änderung pro Turn. Wer Düse, Spur und Luftdruck gleichzeitig verstellt, weiß hinterher nur, dass irgendetwas geholfen hat.</p></div>
   <figure class="bild"><img src="../img/testtag.webp" loading="lazy" width="720" height="697" alt="App-Bild: Testtag mit drei Turns, der dritte ist der schnellste"><figcaption>Drei Turns, zwei Änderungen, eine Bestzeit.</figcaption></figure>
@@ -215,9 +218,9 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
 <section class="kap" id="feierabend">
   <div class="uhr">17:00</div>
   <div><h2>Kart im Hänger, Daten im Trockenen</h2>
-    <p>Öffne den Testtag und sieh, welcher Turn der schnellste war und was du davor geändert hast. Zwei Sessions auf derselben Strecke stellst du unter „Vergleich“ nebeneinander, auf Wunsch nur mit den Unterschieden.</p>
+    <p>Öffne den Testtag und sieh, welcher Turn der schnellste war und was du davor geändert hast. <span class="b">bald</span> Zwei Sessions auf derselben Strecke stellst du unter „Vergleich“ nebeneinander, auf Wunsch nur mit den Unterschieden.</p>
     <p>Und beim nächsten Besuch? Öffne die Strecke. Dort stehen deine schnellste trockene und deine schnellste nasse Runde samt Setup. „Neue Session mit diesem Setup“, und du fängst da an, wo du heute aufgehört hast.</p>
-    <p class="tip">Speichere ab und zu ein Backup: Einstellungen, „Backup exportieren“. Oder schalte die freiwillige Cloud-Sicherung ein. Fotos bleiben dabei auf dem Handy, dafür nimmst du die Backup-Datei.</p></div>
+    <p class="tip">Speichere ab und zu ein Backup: Einstellungen, „Backup exportieren“. Oder schalte die freiwillige Cloud-Sicherung ein. <span class="b">bald</span> Fotos bleiben dabei auf dem Handy, dafür nimmst du die Backup-Datei.</p></div>
   <figure class="bild"><img src="../img/bestof.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Beste Runde trocken und nass mit dem Setup dazu"><figcaption>Dein schnellstes Setup, trocken und nass.</figcaption></figure>
 </section>
 
@@ -242,7 +245,7 @@ figcaption{font-size:14px;color:var(--sub);margin-top:20px}
     <tr><th scope="row">Laptimer-Datei einlesen</th><td>Einstellungen, „Laptimer-Datei importieren“</td></tr>
     <tr><th scope="row">Alles in Excel ansehen</th><td>Einstellungen, „Auswerten in Excel“</td></tr>
     <tr><th scope="row">Neues Handy</th><td>Altes Handy: „Backup exportieren“. Neues Handy: „Backup importieren“</td></tr>
-    <tr><th scope="row">Cloud ein- oder ausschalten</th><td>Einstellungen, „Cloud und Bestenliste“. Das Konto ist ab 18 Jahren.</td></tr>
+    <tr><th scope="row">Cloud ein- oder ausschalten</th><td>Einstellungen, „Cloud und Bestenliste“. Das Konto ist ab 18 Jahren. <span class="b">bald</span></td></tr>
     <tr><th scope="row">Etwas klemmt oder fehlt</th><td>Startbildschirm, „Feedback an den Entwickler“</td></tr>
   </tbody></table>
 </div></section>

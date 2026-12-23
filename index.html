@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KartLab: Setup-Buch fürs Kart</title>
 <meta name="claude:search" content="Landingpage der Android-App KartLab, einem digitalen Setup-Buch für Kartfahrer. Besucher sehen Funktionen, suchen ihre Kartbahn unter 64 Strecken, schauen das Video und laden die App im Play Store. Nachtblau, Orange und Streckengrün mit echten App-Bildern.">
-<meta name="description" content="KartLab speichert Setup, Wetter und Rundenzeiten zu jedem Turn. Offline an der Strecke, auf Wunsch mit Cloud-Sicherung, kostenlos im Google Play Store.">
+<meta name="description" content="KartLab speichert Setup, Wetter und Rundenzeiten zu jedem Turn. Offline an der Strecke, ohne Konto, kostenlos im Google Play Store.">
 <meta property="og:title" content="KartLab: Nie wieder vergessen, was schnell war.">
 <meta property="og:description" content="Setup, Wetter und Rundenzeiten zu jedem Turn auf dem Handy. Kostenlos im Google Play Store.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://kartlab.steffenade.de/">
+<meta property="og:image" content="https://kartlab.steffenade.de/img/poster.webp">
+<link rel="canonical" href="https://kartlab.steffenade.de/">
 <meta name="theme-color" content="#0d1729">
 <link rel="icon" href="img/logo.png">
 <style>
@@ -96,6 +99,7 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;color:#d5deec
 .sw{margin:0;padding:0;list-style:none}.sw li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #33435f}.sw li:first-child{border:0;padding-top:0}
 .sw i{width:52px;height:30px;border-radius:15px;background:#44536d;position:relative;margin-top:2px}.sw i::after{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#fff;left:3px;top:3px}
 .sw b{font-size:18px}.sw span{display:block;color:#b9c5d9;font-size:16px}
+.tag,.b{display:inline-block;background:var(--lila);color:#fff;font-weight:600;border-radius:6px;white-space:nowrap}.tag{font-size:14px;padding:4px 10px;margin-bottom:12px}.b{font-size:13px;padding:0 7px;border-radius:5px;margin-left:4px}
 /* Video */
 .vid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(32px,6vw,88px);align-items:center}.vid video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000}
 /* Liste */
@@ -142,7 +146,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
         <a href="https://play.google.com/store/apps/details?id=com.kartlab.app"><img class="badge" src="img/google-play.png" width="478" height="142" alt="Jetzt bei Google Play"></a>
         <div class="qr"><img src="img/qr.svg" alt="QR-Code zum Play Store" width="92" height="92"><span>Mit dem Handy<br>scannen und laden</span></div>
       </div>
-      <p class="facts">Kostenlos und ohne Werbung. Ein Konto brauchst du nur für die Online-Funktionen. Für Android ab Version 7.</p>
+      <p class="facts">Kostenlos, ohne Werbung und ohne Konto. Für Android ab Version 7.</p>
     </div>
     <div class="phone"><div><img src="img/bestof.webp" width="600" height="1231" alt="App-Bild: Beste Runde auf der Strecke, trocken 42,380 und nass 46,310 Sekunden, darunter das Setup dazu"></div></div>
   </div>
@@ -216,30 +220,30 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 <section class="band gras"><div class="in row">
   <div class="txt"><h2>Strecke üben, bevor du da bist</h2>
     <p>Lerne die Streckenführung in der Draufsicht kennen und fahr drei Runden auf Zeit. Deine eigene Bestrunde fährt als Geist mit.</p>
-    <ul><li>Auf allen 56 Strecken mit Layout</li><li>Zeiten auf echtem Rundenniveau und Motorsound aus einer echten Kart-Aufnahme</li><li>Lenken durch Tippen oder Neigen</li><li>Funktioniert ohne Netz</li></ul></div>
+    <ul><li>Auf allen 56 Strecken mit Layout</li><li>Kommt bald: Zeiten auf echtem Rundenniveau und Motorsound aus einer echten Kart-Aufnahme</li><li>Lenken durch Tippen oder Neigen</li><li>Funktioniert ohne Netz</li></ul></div>
   <div class="phone"><div><img src="img/spiel.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Kart in der Draufsicht auf der Strecke, der Geist fährt voraus"></div></div>
 </div></section>
 
 <section class="band" id="testtag"><div class="in">
   <h2>Vom ersten Turn bis zum Feierabend</h2>
-  <p class="lead">KartLab begleitet dich durch den Testtag und merkt sich, was du verändert hast.</p>
+  <p class="lead">Diese Funktionen sind fertig gebaut und kommen mit dem nächsten Update in den Play Store.</p>
 
   <div class="row">
-    <div><h3>Ein Testtag, alle Turns</h3>
+    <div><span class="tag">Kommt bald</span><h3>Ein Testtag, alle Turns</h3>
       <p>„Turn beenden“ sichert deine Fahrt und nimmt das Setup in den nächsten Turn mit. Am Abend siehst du auf einen Blick, welche Änderung etwas gebracht hat.</p>
       <ul><li>Bestzeit und Abstand je Turn, der beste in Lila</li><li>Geänderte Setup-Werte sind markiert</li><li>Meldung, sobald du deine Streckenbestzeit schlägst</li></ul></div>
     <div class="frag"><img src="img/testtag.webp" loading="lazy" width="720" height="697" alt="App-Bild: Testtag mit drei Turns, Turn 3 mit 42.380 Sekunden als bester markiert"></div>
   </div>
 
   <div class="row r">
-    <div><h3>Das ganze Setup in einer Skizze</h3>
+    <div><span class="tag">Kommt bald</span><h3>Das ganze Setup in einer Skizze</h3>
       <p>Tippe auf Reifen, Düse, Kette oder Achse und trag den Wert direkt am Kart ein. Kein Suchen in langen Formularen.</p>
       <ul><li>Luftdruck, Spur, Sturz und Übersetzung an ihrem Platz</li><li>Klasse, Motor und Gewicht einmal festlegen, jede neue Session übernimmt sie</li></ul></div>
     <div class="phone"><img src="img/skizze.webp" loading="lazy" width="600" height="1062" alt="App-Bild: Kart von oben mit Luftdruck je Rad, Sturz, Spur, Düse, Kette und Übersetzung"></div>
   </div>
 
   <div class="cloud" id="online">
-    <div><h3>Online nur, wenn du willst</h3>
+    <div><span class="tag">Kommt bald</span><h3>Online nur, wenn du willst</h3>
       <p>KartLab läuft komplett auf deinem Handy. Drei Online-Funktionen kannst du einzeln einschalten und jederzeit wieder ausschalten. Dafür brauchst du ein Google-Konto und musst volljährig sein.</p>
       <p>Die Cloud-Sicherung ist zunächst kostenlos und wird später voraussichtlich etwas kosten. Du erfährst es vorher in der App.</p></div>
     <ul class="sw">
@@ -257,15 +261,16 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 
 <section class="band sun"><div class="in">
   <h2>Alle Funktionen</h2>
+  <p class="lead">Mit „bald“ markierte Punkte kommen mit dem nächsten Update.</p>
   <div class="all" id="all"></div>
 </div></section>
 
 <section class="band" id="fragen"><div class="in faq">
   <h2>Häufige Fragen</h2>
   <div>
-    <details open><summary>Was kostet KartLab?</summary><p>Die App ist kostenlos und enthält keine Werbung. Nur für die Cloud-Sicherung fallen später voraussichtlich Kosten an. Sie ist freiwillig, und ohne deine Zustimmung zahlst du nichts.</p></details>
+    <details open><summary>Was kostet KartLab?</summary><p>Die App ist kostenlos und enthält keine Werbung. Nur für die geplante Cloud-Sicherung fallen später voraussichtlich Kosten an. Sie ist freiwillig, und ohne deine Zustimmung zahlst du nichts.</p></details>
     <details><summary>Funktioniert die App ohne Internet?</summary><p>Ja. Nur das automatische Wetter braucht Netz, ohne Netz trägst du es von Hand ein.</p></details>
-    <details><summary>Wo liegen meine Daten?</summary><p>Auf deinem Handy. Schaltest du die Cloud-Sicherung ein, liegt zusätzlich eine Kopie ohne Fotos bei Google Firebase in Frankfurt. Ein Backup speicherst du als Datei, wo du möchtest, und spielst es auf einem neuen Handy wieder ein.</p></details>
+    <details><summary>Wo liegen meine Daten?</summary><p>Auf deinem Handy. Mit dem nächsten Update kannst du freiwillig eine Cloud-Sicherung einschalten. Ein Backup speicherst du als Datei, wo du möchtest, und spielst es auf einem neuen Handy wieder ein.</p></details>
     <details><summary>Gibt es KartLab für das iPhone?</summary><p>Nein, derzeit nur für Android ab Version 7.</p></details>
     <details><summary>Meine Strecke fehlt. Was nun?</summary><p>Leg sie in der App an und übernimm deine GPS-Position. Das Layout zeichnest du mit einer GPS-Runde oder holst es aus einer Laptimer-, KML- oder GPX-Datei.</p></details>
     <details><summary>Ich habe eine Idee oder einen Fehler gefunden.</summary><p>Schreib an <a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a> oder tippe in der App auf „Feedback an den Entwickler“.</p></details>
@@ -311,16 +316,16 @@ const calc=()=>{const z=v('zd');let bad='';R.forEach(([k,n])=>{const c=v('c_'+k)
 $('#calc').addEventListener('input',calc);$('#calc').addEventListener('submit',e=>e.preventDefault());
 document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{const z=v('zd');$('#zd').value=Math.max(.01,(isNaN(z)?.8:z)+b.dataset.d*.01).toFixed(2).replace('.',',');calc()}));calc()}
 const F={
-'Session und Setup':['Reifen, Fahrwerk, Motor und Vergaser in einem Formular','Eigene Felder mit Sternen auswählen','Setup kopieren oder als Basis speichern','Checkliste vor dem Start','Fotos, Fahrerfeedback und Notizen','Testtag mit Turns','Neue Kart-Skizze zum Antippen','Grundeinstellung für neue Sessions'],
+'Session und Setup':['Reifen, Fahrwerk, Motor und Vergaser in einem Formular','Eigene Felder mit Sternen auswählen','Setup kopieren oder als Basis speichern','Checkliste vor dem Start','Fotos, Fahrerfeedback und Notizen','*Testtag mit Turns','*Neue Kart-Skizze zum Antippen','*Grundeinstellung für neue Sessions'],
 'Reifen und Vermessung':['Luftdruck kalt und warm für jedes Rad','Kaltdruck-Rechner für jedes Rad','Sturz und Spur vom Sniper-Raster ablesen'],
 'Wetter':['Temperatur, Luftfeuchte und Luftdruck automatisch','Luftdichte wird berechnet'],
-'Zeiten':['Stoppuhr für drei Fahrer und vier Sektoren','Runden mit den Lautstärketasten','Bestzeiten trocken und nass','Idealrunde aus deinen besten Abschnitten','Meldung bei neuer Streckenbestzeit','Fehltipps unter 30 Sekunden zählen nicht'],
+'Zeiten':['Stoppuhr für drei Fahrer und vier Sektoren','Runden mit den Lautstärketasten','Bestzeiten trocken und nass','Idealrunde aus deinen besten Abschnitten','*Meldung bei neuer Streckenbestzeit','*Fehltipps unter 30 Sekunden zählen nicht'],
 'Laptimer':['Import von MyChron, Alfano, Unipro und CSV','Tempo, Drehzahl, G-Kräfte und Temperatur als Kurve','Zeitverlust über die Strecke'],
-'Strecken':['64 Bahnen mit Suche und Länderfilter','Layout per GPS, KML, GPX oder Laptimer','Kurven markieren und nach jeder Session bewerten','Zusammengelegte Strecken wieder trennen'],
+'Strecken':['64 Bahnen mit Suche und Länderfilter','Layout per GPS, KML, GPX oder Laptimer','Kurven markieren und nach jeder Session bewerten','*Zusammengelegte Strecken wieder trennen'],
 'Abstimmung und Wissen':['Assistent vom Fahrverhalten zur Maßnahme','Auswertung, z. B. Hauptdüse gegen Luftdichte','Wiki mit Abstimmung, Reglement und eigenen Notizen'],
-'Strecke üben':['Drei Runden auf Zeit gegen deinen Geist','Motorsound aus einer echten Kart-Aufnahme','Zeiten auf echtem Rundenniveau','Online-Bestenliste'],
-'Daten':['Offline nutzbar, auch ohne Konto','Backup als Datei','Export für Excel (CSV)','Freiwillige Cloud-Sicherung']};
-$('#all').innerHTML=Object.entries(F).map(([h,l])=>`<section><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('');
+'Strecke üben':['Drei Runden auf Zeit gegen deinen Geist','*Motorsound aus einer echten Kart-Aufnahme','*Zeiten auf echtem Rundenniveau','*Online-Bestenliste'],
+'Daten':['Offline nutzbar, auch ohne Konto','Backup als Datei','Export für Excel (CSV)','*Freiwillige Cloud-Sicherung']};
+$('#all').innerHTML=Object.entries(F).map(([h,l])=>`<section><h3>${h}</h3><ul>${l.map(x=>(x[0]==='*'?`<li>${x.slice(1)} <span class="b">bald</span></li>`:`<li>${x}</li>`)).join('')}</ul></section>`).join('');
 }
 </script>
 </body>

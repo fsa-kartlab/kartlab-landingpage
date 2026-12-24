@@ -242,6 +242,14 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
     <div class="phone"><img src="img/skizze.webp" loading="lazy" width="600" height="1062" alt="App-Bild: Kart von oben mit Luftdruck je Rad, Sturz, Spur, Düse, Kette und Übersetzung"></div>
   </div>
 
+  <div class="row" id="regen">
+    <div><span class="tag">Kommt etwas später</span><h3>Es regnet. Was jetzt?</h3>
+      <p>Der neue Wiki-Eintrag „Was tun bei Regen?“ führt dich durch den Umbau vom Trocken- zum Regen-Setup, auch ohne Netz.</p>
+      <ul><li>Spur hinten schmaler, vorne breiter, mehr Nachlauf, Chassis weicher</li><li>Reifendruck, Übersetzung und was der Motor braucht</li><li>Wie schmal darf die Hinterachse sein? Bei Rotax Junior, Senior und DD2 sind es mindestens 1340 mm (RMC Germany 2026)</li></ul>
+      <p>Vor dem Umbau immer im aktuellen Reglement deiner Serie nachschlagen. Die Werte unterscheiden sich je Klasse und Jahr.</p></div>
+    <div class="frag hoch"><img src="img/regen.webp" loading="lazy" width="720" height="1187" alt="App-Bild: Wiki-Eintrag Was tun bei Regen? mit den ersten Schritten für Reifen und Fahrwerk"></div>
+  </div>
+
   <div class="cloud" id="online">
     <div><span class="tag">Kommt bald</span><h3>Online nur, wenn du willst</h3>
       <p>KartLab läuft komplett auf deinem Handy. Drei Online-Funktionen kannst du einzeln einschalten und jederzeit wieder ausschalten. Dafür brauchst du ein Google-Konto und musst volljährig sein.</p>
@@ -322,7 +330,7 @@ const F={
 'Zeiten':['Stoppuhr für drei Fahrer und vier Sektoren','Runden mit den Lautstärketasten','Bestzeiten trocken und nass','Idealrunde aus deinen besten Abschnitten','*Meldung bei neuer Streckenbestzeit','*Fehltipps unter 30 Sekunden zählen nicht'],
 'Laptimer':['Import von MyChron, Alfano, Unipro und CSV','Tempo, Drehzahl, G-Kräfte und Temperatur als Kurve','Zeitverlust über die Strecke'],
 'Strecken':['64 Bahnen mit Suche und Länderfilter','Layout per GPS, KML, GPX oder Laptimer','Kurven markieren und nach jeder Session bewerten','*Zusammengelegte Strecken wieder trennen'],
-'Abstimmung und Wissen':['Assistent vom Fahrverhalten zur Maßnahme','Auswertung, z. B. Hauptdüse gegen Luftdichte','Wiki mit Abstimmung, Reglement und eigenen Notizen'],
+'Abstimmung und Wissen':['Assistent vom Fahrverhalten zur Maßnahme','Auswertung, z. B. Hauptdüse gegen Luftdichte','Wiki mit Abstimmung, Reglement und eigenen Notizen','*Was tun bei Regen? Setup und Reglement'],
 'Strecke üben':['Drei Runden auf Zeit gegen deinen Geist','*Motorsound aus einer echten Kart-Aufnahme','*Zeiten auf echtem Rundenniveau','*Online-Bestenliste'],
 'Daten':['Offline nutzbar, auch ohne Konto','Backup als Datei','Export für Excel (CSV)','*Freiwillige Cloud-Sicherung']};
 $('#all').innerHTML=Object.entries(F).map(([h,l])=>`<section><h3>${h}</h3><ul>${l.map(x=>(x[0]==='*'?`<li>${x.slice(1)} <span class="b">bald</span></li>`:`<li>${x}</li>`)).join('')}</ul></section>`).join('');

@@ -60,6 +60,9 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;color:#d5deec
 .steps h3::before{content:counter(s) ". "}
 .steps p{margin-top:8px;color:var(--sub)}
 .hb{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:44px;color:var(--sub)}
+/* Neu */
+.neu{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.neu a{display:block;height:100%;padding:20px 0 24px;border-top:1px solid #44536d;text-decoration:none;color:#b9c5d9}.neu b{display:block;font:700 22px/1.2 Saira,sans-serif;color:#fff;margin-bottom:6px}.neu a:hover{border-color:var(--or)}.neu a:hover b{color:#ff9a55}
 /* Funktionen */
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;margin-top:clamp(56px,7vw,96px)}
 .row.r>:first-child{order:2}
@@ -67,6 +70,7 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;color:#d5deec
 .row li::before,.txt li::before{content:"";position:absolute;left:0;top:18px;width:14px;height:5px;border-radius:2px;background:var(--or)}
 .row p{margin-top:14px;color:var(--sub)}
 .frag{border-radius:22px;background:var(--navy);padding:10px;box-shadow:0 18px 40px rgba(13,23,41,.2)}.frag img{border-radius:14px;width:100%}
+.frag figure{margin:0;padding:12px 8px 6px}.frag figcaption{color:#d5deec;font-size:16px;margin-bottom:8px}
 .hoch{max-width:380px;width:100%;margin:auto}
 /* Rechner */
 .calc{margin-top:clamp(48px,6vw,80px);background:var(--navy);color:#fff;border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px clamp(28px,5vw,64px);align-items:center}
@@ -92,8 +96,8 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;color:#d5deec
 /* Spiel */
 .gras{background:repeating-linear-gradient(115deg,#2c7a37 0 90px,#287133 90px 180px);color:#fff;overflow:hidden;padding-block:0}
 .gras .row{margin:0;align-items:center}.gras .txt{padding-block:clamp(56px,8vw,104px)}.gras p{color:#fff;margin-top:16px}.gras li::before{background:#fff}
-.gras .phone{align-self:end;margin-bottom:0;border-radius:40px 40px 0 0;padding-bottom:0}.gras .phone div{overflow:hidden;border-radius:32px 32px 0 0;max-height:520px}.gras .phone img{border-radius:0}
-/* Neu */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-block:48px;align-items:start}.duo .phone{width:100%;max-width:270px;border-radius:34px;padding:7px}.duo .phone img{border-radius:27px}.duo .phone+.phone{margin-top:48px}
+/* Cloud */
 .cloud{margin-top:clamp(56px,7vw,96px);background:var(--navy);color:#fff;border-radius:28px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
 .cloud p{color:#b9c5d9;margin-top:14px}
 .sw{margin:0;padding:0;list-style:none}.sw li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #33435f}.sw li:first-child{border:0;padding-top:0}
@@ -113,7 +117,7 @@ details p{padding:0 0 20px;color:var(--sub)}
 .end{background:var(--or);color:var(--navy)}.end .in{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}.end p{margin-top:12px;font-size:18px}
 .end .badge{height:72px;width:auto}
 footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font-size:15px}footer nav{display:flex;flex-wrap:wrap;gap:6px 26px;margin-bottom:22px}footer nav a{padding:10px 0;color:#fff}footer p{max-width:90ch;font-size:14px;margin-top:8px}
-@media(max-width:900px){header nav{display:none}.qr{display:none}
+@media(max-width:900px){header nav{display:none}.neu{grid-template-columns:repeat(2,minmax(0,1fr))}.qr{display:none}
  .steps{grid-template-columns:1fr;gap:28px}.all{columns:2}}
 @media(max-width:760px){
  .hero .in,.row,.cloud,.vid,.faq,.calc{grid-template-columns:minmax(0,1fr)}
@@ -121,14 +125,14 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
  .bahn{left:0;top:575px;width:560px;margin-left:-70px}
  .row.r>:first-child{order:0}.gras .txt{padding-bottom:0}.vid video{max-width:320px;margin:auto}
  .find button{flex:1 1 40%}#wall{grid-template-columns:repeat(3,minmax(0,1fr))}#wall.kurz li:nth-child(n+13){display:none}#wall.kurz+#mehr{display:inline-flex}}
-@media(max-width:560px){.rad>div{padding:12px}.rad output{font-size:28px}.all{columns:1}}
+@media(max-width:560px){.neu{grid-template-columns:1fr}.neu a{padding:16px 0 18px}.duo{gap:12px}.duo .phone{border-radius:24px;padding:5px}.duo .phone img{border-radius:19px}.duo .phone+.phone{margin-top:28px}.rad>div{padding:12px}.rad output{font-size:28px}.all{columns:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bahn .kart{animation:none}}
 </style>
 </head>
 <body>
 <header><div class="in">
   <a class="brand" href="#start"><img src="img/logo.png" alt="">KartLab</a>
-  <nav aria-label="Seite"><a href="#funktionen">Funktionen</a><a href="#luftdruck">Luftdruck</a><a href="#strecken">Strecken</a><a href="#online">Cloud</a><a href="handbuch/index.html">Handbuch</a><a href="#fragen">Fragen</a></nav>
+  <nav aria-label="Seite"><a href="#neu">Neu</a><a href="#funktionen">Funktionen</a><a href="#luftdruck">Luftdruck</a><a href="#strecken">Strecken</a><a href="#online">Cloud</a><a href="handbuch/index.html">Handbuch</a><a href="#fragen">Fragen</a></nav>
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.kartlab.app">App laden</a>
 </div></header>
 
@@ -161,6 +165,19 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
     <li><h3>Fahren und festhalten</h3><p>Runden mitstoppen oder aus dem Laptimer holen und die Setup-Werte eintragen. Gespeichert wird von selbst.</p></li>
   </ol>
   <p class="hb"><a class="btn" href="handbuch/index.html">Handbuch lesen</a><span>Ein Tag an der Strecke, in fünf Minuten erzählt.</span></p>
+</div></section>
+
+<section class="band navy" id="neu"><div class="in">
+  <h2>Neu in KartLab</h2>
+  <p class="lead">Das alles kommt mit dem nächsten Update in den Play Store. Hier kannst du es dir schon ansehen.</p>
+  <ul class="neu">
+    <li><a href="#reglement"><b>Reglement im Blick</b>Die Grenzwerte deiner Klasse stehen direkt unter dem Feld.</a></li>
+    <li><a href="#regen"><b>Hilfe bei Regen</b>Vom Trocken- zum Regen-Setup, Schritt für Schritt.</a></li>
+    <li><a href="#spiel"><b>Strecke üben mit Pedalen</b>Gas, Bremse und Lenken durch Neigen, dazu eine Bestenliste.</a></li>
+    <li><a href="#turns"><b>Ein Testtag, alle Turns</b>Du siehst, welche Änderung etwas gebracht hat.</a></li>
+    <li><a href="#skizze"><b>Setup in der Kart-Skizze</b>Werte dort eintragen, wo sie am Kart hingehören.</a></li>
+    <li><a href="#online"><b>Cloud, wenn du willst</b>Sessions sichern und auf mehreren Geräten nutzen.</a></li>
+  </ul>
 </div></section>
 
 <section class="band sun" id="funktionen"><div class="in">
@@ -217,33 +234,48 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
   <p class="src">Streckenlayouts zum Teil aus <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap-Mitwirkenden (ODbL)</a>. Nicht im gleichen Maßstab gezeichnet.</p>
 </div></section>
 
-<section class="band gras"><div class="in row">
+<section class="band gras" id="spiel"><div class="in row">
   <div class="txt"><h2>Strecke üben, bevor du da bist</h2>
     <p>Lerne die Streckenführung in der Draufsicht kennen und fahr drei Runden auf Zeit. Deine eigene Bestrunde fährt als Geist mit.</p>
-    <ul><li>Auf allen 56 Strecken mit Layout</li><li>Kommt bald: Zeiten auf echtem Rundenniveau und Motorsound aus einer echten Kart-Aufnahme</li><li>Lenken durch Tippen oder Neigen</li><li>Funktioniert ohne Netz</li></ul></div>
-  <div class="phone"><div><img src="img/spiel.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Kart in der Draufsicht auf der Strecke, der Geist fährt voraus"></div></div>
+    <ul><li>Auf allen 56 Strecken mit Layout, auch ohne Netz</li>
+      <li>Gas und Bremse als eigene Pedale <span class="b">bald</span></li>
+      <li>Lenken mit dem Daumen oder durch Neigen, egal wie du das Handy hältst <span class="b">bald</span></li>
+      <li>Bestenliste für alle, die auf deinem Handy fahren. Namen kannst du wieder entfernen <span class="b">bald</span></li>
+      <li>Auf Wunsch online: Wer dieselbe Strecke fährt, steht in derselben Liste <span class="b">bald</span></li>
+      <li>Zeiten auf echtem Rundenniveau und Motorsound aus einer echten Kart-Aufnahme <span class="b">bald</span></li></ul></div>
+  <div class="duo"><div class="phone"><img src="img/spiel.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Kart in der Draufsicht, unten Lenkfeld, Bremse und Gas, der Geist fährt voraus"></div>
+    <div class="phone"><img src="img/spielstart.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Startbild für Oppenrod mit Bestzeit und Bestenliste von Max, Leon und Papa"></div></div>
 </div></section>
 
 <section class="band" id="testtag"><div class="in">
   <h2>Vom ersten Turn bis zum Feierabend</h2>
   <p class="lead">Diese Funktionen sind fertig gebaut und kommen mit dem nächsten Update in den Play Store.</p>
 
-  <div class="row">
+  <div class="row" id="turns">
     <div><span class="tag">Kommt bald</span><h3>Ein Testtag, alle Turns</h3>
       <p>„Turn beenden“ sichert deine Fahrt und nimmt das Setup in den nächsten Turn mit. Am Abend siehst du auf einen Blick, welche Änderung etwas gebracht hat.</p>
       <ul><li>Bestzeit und Abstand je Turn, der beste in Lila</li><li>Geänderte Setup-Werte sind markiert</li><li>Meldung, sobald du deine Streckenbestzeit schlägst</li></ul></div>
     <div class="frag"><img src="img/testtag.webp" loading="lazy" width="720" height="697" alt="App-Bild: Testtag mit drei Turns, Turn 3 mit 42.380 Sekunden als bester markiert"></div>
   </div>
 
-  <div class="row r">
+  <div class="row r" id="skizze">
     <div><span class="tag">Kommt bald</span><h3>Das ganze Setup in einer Skizze</h3>
       <p>Tippe auf Reifen, Düse, Kette oder Achse und trag den Wert direkt am Kart ein. Kein Suchen in langen Formularen.</p>
       <ul><li>Luftdruck, Spur, Sturz und Übersetzung an ihrem Platz</li><li>Klasse, Motor und Gewicht einmal festlegen, jede neue Session übernimmt sie</li></ul></div>
     <div class="phone"><img src="img/skizze.webp" loading="lazy" width="600" height="1062" alt="App-Bild: Kart von oben mit Luftdruck je Rad, Sturz, Spur, Düse, Kette und Übersetzung"></div>
   </div>
 
-  <div class="row" id="regen">
-    <div><span class="tag">Kommt etwas später</span><h3>Es regnet. Was jetzt?</h3>
+  <div class="row" id="reglement">
+    <div><span class="tag">Kommt bald</span><h3>Passt das noch zum Reglement?</h3>
+      <p>Wähl deine Klasse einmal aus. Danach steht der erlaubte Bereich klein unter dem Feld. Rot wird es erst, wenn dein Wert nicht passt.</p>
+      <ul><li>RMC Clubsport 2026: Micro, Mini, Junior, Senior, DD2 und DD2 Masters</li><li>Spurweite hinten, Gesamtgewicht und Elektrodenabstand, bei Micro und Mini auch die Übersetzung</li><li>Fährst du in einem anderen Jahr, erinnert dich KartLab daran, die Werte zu prüfen</li></ul>
+      <p>KartLab warnt nur und sperrt nichts. Verbindlich ist immer die Ausschreibung deiner Serie.</p></div>
+    <div class="frag"><figure><figcaption>Zu schmal eingestellt</figcaption><img src="img/regl-rot.webp" loading="lazy" width="720" height="249" alt="App-Bild: Spurweite hinten 1320 mm, rot markiert, 20 mm unter Minimum 1340"></figure>
+      <figure><figcaption>Alles im erlaubten Bereich</figcaption><img src="img/regl-ok.webp" loading="lazy" width="720" height="381" alt="App-Bild: Spurweite hinten 1360 mm, darunter klein 1340 bis 1400 mm, und Gesamtgewicht 146 kg, mindestens 145 kg"></figure></div>
+  </div>
+
+  <div class="row r" id="regen">
+    <div><span class="tag">Kommt bald</span><h3>Es regnet. Was jetzt?</h3>
       <p>Der neue Wiki-Eintrag „Regen / Nass“ führt dich durch den Umbau vom Trocken- zum Regen-Setup, auch ohne Netz.</p>
       <ul><li>Spur hinten schmaler, vorne breiter, mehr Nachlauf, Chassis weicher</li><li>Reifendruck und Übersetzung, z. B. Motorritzel von 12 auf 11</li><li>Wie schmal darf die Hinterachse sein? Bei Rotax Junior, Senior und DD2 sind es mindestens 1340 mm (RMC Germany 2026)</li></ul>
       <p>Vor dem Umbau immer im aktuellen Reglement deiner Serie nachschlagen. Die Werte unterscheiden sich je Klasse und Jahr. <b>Steht alles in der App unter „Wiki“.</b></p></div>
@@ -256,7 +288,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
       <p>Die Cloud-Sicherung ist zunächst kostenlos und wird später voraussichtlich etwas kosten. Du erfährst es vorher in der App.</p></div>
     <ul class="sw">
       <li><i aria-hidden="true"></i><div><b>Cloud-Sicherung</b><span>Sessions, Strecken und Setups sichern und auf mehreren Geräten nutzen. Fotos bleiben auf dem Handy.</span></div></li>
-      <li><i aria-hidden="true"></i><div><b>Online-Bestenliste</b><span>Deine beste Runde aus „Strecke üben“ mit Spitznamen gegen andere.</span></div></li>
+      <li><i aria-hidden="true"></i><div><b>Online-Bestenliste</b><span>Deine beste Runde aus „Strecke üben“ mit Spitznamen gegen andere, eine gemeinsame Liste je Strecke.</span></div></li>
       <li><i aria-hidden="true"></i><div><b>Setups für Auswertungen teilen</b><span>Setup-Werte und Zeiten unter einer Zufallskennung, ohne Namen, Notizen und Fotos.</span></div></li>
     </ul>
   </div>
@@ -279,6 +311,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
     <details open><summary>Was kostet KartLab?</summary><p>Die App ist kostenlos und enthält keine Werbung. Nur für die geplante Cloud-Sicherung fallen später voraussichtlich Kosten an. Sie ist freiwillig, und ohne deine Zustimmung zahlst du nichts.</p></details>
     <details><summary>Funktioniert die App ohne Internet?</summary><p>Ja. Nur das automatische Wetter braucht Netz, ohne Netz trägst du es von Hand ein.</p></details>
     <details><summary>Wo liegen meine Daten?</summary><p>Auf deinem Handy. Mit dem nächsten Update kannst du freiwillig eine Cloud-Sicherung einschalten. Ein Backup speicherst du als Datei, wo du möchtest, und spielst es auf einem neuen Handy wieder ein.</p></details>
+    <details><summary>Woher kommen die Grenzwerte aus dem Reglement?</summary><p>Aus den veröffentlichten Regeln der Rotax Max Challenge, Stand 2026. Die Anzeige kommt mit dem nächsten Update. Sie ist eine Hilfe beim Einstellen. Reglements ändern sich jedes Jahr, deshalb gilt vor dem Rennen immer die aktuelle Ausschreibung deiner Serie.</p></details>
     <details><summary>Gibt es KartLab für das iPhone?</summary><p>Nein, derzeit nur für Android ab Version 7.</p></details>
     <details><summary>Meine Strecke fehlt. Was nun?</summary><p>Leg sie in der App an und übernimm deine GPS-Position. Das Layout zeichnest du mit einer GPS-Runde oder holst es aus einer Laptimer-, KML- oder GPX-Datei.</p></details>
     <details><summary>Ich habe eine Idee oder einen Fehler gefunden.</summary><p>Schreib an <a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a> oder tippe in der App auf „Feedback an den Entwickler“.</p></details>
@@ -293,7 +326,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 
 <footer><div class="in">
   <nav aria-label="Rechtliches"><a href="handbuch/index.html">Handbuch</a><a href="impressum/index.html">Impressum</a><a href="https://fsa-kartlab.github.io/kartlab-datenschutz/">Datenschutz der App</a><a href="https://fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen/">Konto löschen</a><a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a></nav>
-  <p>Zeiten und Setup-Werte in den App-Bildern sind Beispiele.</p>
+  <p>Namen, Zeiten und Setup-Werte in den App-Bildern sind Beispiele.</p>
   <p>Google Play und das Google Play-Logo sind Marken von Google LLC. AiM, MyChron, Alfano und Unipro sind Marken ihrer Inhaber, KartLab steht mit ihnen in keiner Verbindung.</p>
 </div></footer>
 
@@ -330,8 +363,8 @@ const F={
 'Zeiten':['Stoppuhr für drei Fahrer und vier Sektoren','Runden mit den Lautstärketasten','Bestzeiten trocken und nass','Idealrunde aus deinen besten Abschnitten','*Meldung bei neuer Streckenbestzeit','*Fehltipps unter 30 Sekunden zählen nicht'],
 'Laptimer':['Import von MyChron, Alfano, Unipro und CSV','Tempo, Drehzahl, G-Kräfte und Temperatur als Kurve','Zeitverlust über die Strecke'],
 'Strecken':['64 Bahnen mit Suche und Länderfilter','Layout per GPS, KML, GPX oder Laptimer','Kurven markieren und nach jeder Session bewerten','*Zusammengelegte Strecken wieder trennen'],
-'Abstimmung und Wissen':['Assistent vom Fahrverhalten zur Maßnahme','Auswertung, z. B. Hauptdüse gegen Luftdichte','Wiki mit Abstimmung, Reglement und eigenen Notizen','*Regen / Nass: Setup und Reglement'],
-'Strecke üben':['Drei Runden auf Zeit gegen deinen Geist','*Motorsound aus einer echten Kart-Aufnahme','*Zeiten auf echtem Rundenniveau','*Online-Bestenliste'],
+'Abstimmung und Wissen':['Assistent vom Fahrverhalten zur Maßnahme','Auswertung, z. B. Hauptdüse gegen Luftdichte','Wiki mit Abstimmung, Reglement und eigenen Notizen','*Regen / Nass: Setup und Reglement','*Grenzwerte aus dem Reglement direkt im Setup'],
+'Strecke üben':['Drei Runden auf Zeit gegen deinen Geist','*Pedale für Gas und Bremse','*Lenken mit dem Daumen oder durch Neigen','*Bestenliste für alle Fahrer auf dem Handy','*Motorsound aus einer echten Kart-Aufnahme','*Zeiten auf echtem Rundenniveau','*Online-Bestenliste'],
 'Daten':['Offline nutzbar, auch ohne Konto','Backup als Datei','Export für Excel (CSV)','*Freiwillige Cloud-Sicherung']};
 $('#all').innerHTML=Object.entries(F).map(([h,l])=>`<section><h3>${h}</h3><ul>${l.map(x=>(x[0]==='*'?`<li>${x.slice(1)} <span class="b">bald</span></li>`:`<li>${x}</li>`)).join('')}</ul></section>`).join('');
 }

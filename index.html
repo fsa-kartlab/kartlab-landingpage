@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KartLab: Setup-Buch fürs Kart</title>
 <meta name="claude:search" content="Landingpage der Android-App KartLab, einem digitalen Setup-Buch für Kartfahrer. Besucher sehen Funktionen, suchen ihre Kartbahn unter 64 Strecken, schauen das Video und laden die App im Play Store. Nachtblau, Orange und Streckengrün mit echten App-Bildern.">
-<meta name="description" content="KartLab speichert Setup, Wetter und Rundenzeiten zu jedem Turn. Offline an der Strecke, ohne Konto, kostenlos im Google Play Store.">
+<meta name="description" content="KartLab speichert Setup, Wetter und Rundenzeiten zu jedem Turn. Offline an der Strecke, ohne Konto, kostenlos im Google Play Store und als Web-Version für iPhone und PC.">
 <meta property="og:title" content="KartLab: Nie wieder vergessen, was schnell war.">
-<meta property="og:description" content="Setup, Wetter und Rundenzeiten zu jedem Turn auf dem Handy. Kostenlos im Google Play Store.">
+<meta property="og:description" content="Setup, Wetter und Rundenzeiten zu jedem Turn auf dem Handy. Kostenlos im Google Play Store und im Browser für iPhone und PC.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kartlab.steffenade.de/">
 <meta property="og:image" content="https://kartlab.steffenade.de/img/poster.webp">
@@ -60,6 +60,10 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;color:#d5deec
 .steps h3::before{content:counter(s) ". "}
 .steps p{margin-top:8px;color:var(--sub)}
 .hb{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:44px;color:var(--sub)}
+/* Web-Version */
+.web{position:relative;padding-bottom:40px}.web .pc{border-radius:16px;background:#05090f;padding:10px;box-shadow:0 18px 40px rgba(13,23,41,.25);width:92%}.web .pc img{border-radius:8px;width:100%}.web .phone{position:absolute;right:0;bottom:0;width:27%;border-radius:22px;padding:5px;margin:0}.web .phone img{border-radius:17px}
+.home{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px clamp(28px,5vw,64px);align-items:center;margin-top:clamp(48px,6vw,72px);padding:clamp(24px,4vw,40px);border-radius:28px;background:var(--sun)}.home ol{margin:14px 0 0;padding-left:24px}.home li{padding:5px 0 5px 4px}.home li::marker{color:var(--ord);font-weight:700}.home p{margin-top:12px;color:var(--sub);font-size:16px}.home .code{text-align:center;font-size:15px;color:var(--sub)}.home .code img{width:150px;height:150px;border-radius:10px;margin:0 auto 8px}
+.oder{color:#d5deec;margin-bottom:14px}.oder a{color:#ff9a55;font-weight:600}.end .oder{color:inherit}.end .oder a{color:inherit}
 /* Neu */
 .neu{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
 .neu a{display:block;height:100%;padding:20px 0 24px;border-top:1px solid #44536d;text-decoration:none;color:#b9c5d9}.neu b{display:block;font:700 22px/1.2 Saira,sans-serif;color:#fff;margin-bottom:6px}.neu a:hover{border-color:var(--or)}.neu a:hover b{color:#ff9a55}
@@ -119,7 +123,8 @@ details p{padding:0 0 20px;color:var(--sub)}
 .end{background:var(--or);color:var(--navy)}.end .in{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}.end p{margin-top:12px;font-size:18px}
 .end .badge{height:72px;width:auto}
 footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font-size:15px}footer nav{display:flex;flex-wrap:wrap;gap:6px 26px;margin-bottom:22px}footer nav a{padding:10px 0;color:#fff}footer p{max-width:90ch;font-size:14px;margin-top:8px}
-@media(max-width:900px){header nav{display:none}.neu{grid-template-columns:repeat(2,minmax(0,1fr))}.qr{display:none}
+@media(max-width:1130px){header nav{display:none}}
+@media(max-width:900px){.neu{grid-template-columns:repeat(2,minmax(0,1fr))}.qr{display:none}
  .steps{grid-template-columns:1fr;gap:28px}.all{columns:2}}
 @media(max-width:760px){
  .hero .in,.row,.cloud,.vid,.faq,.calc{grid-template-columns:minmax(0,1fr)}
@@ -127,6 +132,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
  .bahn{left:0;top:575px;width:560px;margin-left:-70px}
  .row.r>:first-child{order:0}.gras .txt{padding-bottom:0}.vid video{max-width:320px;margin:auto}
  .find button{flex:1 1 40%}#wall{grid-template-columns:repeat(3,minmax(0,1fr))}#wall.kurz li:nth-child(n+13){display:none}#wall.kurz+#mehr{display:inline-flex}}
+@media(max-width:760px){.home{grid-template-columns:minmax(0,1fr)}.home .code{display:none}}
 @media(max-width:560px){.gw table{font-size:15px}.gw th,.gw td{padding:10px 8px 10px 0;hyphens:auto}.neu{grid-template-columns:1fr}.neu a{padding:16px 0 18px}.duo{gap:12px}.duo .phone{border-radius:24px;padding:5px}.duo .phone img{border-radius:19px}.duo .phone+.phone{margin-top:28px}.rad>div{padding:12px}.rad output{font-size:28px}.all{columns:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bahn .kart{animation:none}}
 </style>
@@ -134,7 +140,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 <body>
 <header><div class="in">
   <a class="brand" href="#start"><img src="img/logo.png" alt="">KartLab</a>
-  <nav aria-label="Seite"><a href="#neu">Neu</a><a href="#funktionen">Funktionen</a><a href="#luftdruck">Luftdruck</a><a href="#strecken">Strecken</a><a href="#online">Cloud</a><a href="handbuch/index.html">Handbuch</a><a href="#fragen">Fragen</a></nav>
+  <nav aria-label="Seite"><a href="#web">iPhone und PC</a><a href="#neu">Neu</a><a href="#funktionen">Funktionen</a><a href="#luftdruck">Luftdruck</a><a href="#strecken">Strecken</a><a href="#online">Cloud</a><a href="handbuch/index.html">Handbuch</a><a href="#fragen">Fragen</a></nav>
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.kartlab.app">App laden</a>
 </div></header>
 
@@ -152,7 +158,8 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
         <a href="https://play.google.com/store/apps/details?id=com.kartlab.app"><img class="badge" src="img/google-play.png" width="478" height="142" alt="Jetzt bei Google Play"></a>
         <div class="qr"><img src="img/qr.svg" alt="QR-Code zum Play Store" width="92" height="92"><span>Mit dem Handy<br>scannen und laden</span></div>
       </div>
-      <p class="facts">Kostenlos, ohne Werbung und ohne Konto. Für Android ab Version 7.</p>
+      <p class="oder">iPhone oder PC? <a href="https://kartlab-app.steffenade.de/">KartLab im Browser öffnen</a></p>
+      <p class="facts">Kostenlos, ohne Werbung und ohne Konto. Für Android ab Version 7, auf iPhone und PC im Browser.</p>
     </div>
     <div class="phone"><div><img src="img/bestof.webp" width="600" height="1231" alt="App-Bild: Beste Runde auf der Strecke, trocken 42,380 und nass 46,310 Sekunden, darunter das Setup dazu"></div></div>
   </div>
@@ -162,16 +169,34 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 <section class="band"><div class="in">
   <h2>In drei Schritten zur ersten Session</h2>
   <ol class="steps">
-    <li><h3>App laden</h3><p>Aus dem Play Store installieren und öffnen. Du brauchst keine Anmeldung und kein Passwort.</p></li>
+    <li><h3>App laden</h3><p>Aus dem Play Store installieren und öffnen, auf iPhone und PC die <a href="#web">Web-Version</a> starten. Du brauchst keine Anmeldung und kein Passwort.</p></li>
     <li><h3>„Neue Session“ tippen</h3><p>Die Strecke erkennt das Handy per GPS, das Wetter kommt automatisch dazu, solange du Netz hast.</p></li>
     <li><h3>Fahren und festhalten</h3><p>Runden mitstoppen oder aus dem Laptimer holen und die Setup-Werte eintragen. Gespeichert wird von selbst.</p></li>
   </ol>
   <p class="hb"><a class="btn" href="handbuch/index.html">Handbuch lesen</a><span>Ein Tag an der Strecke, in fünf Minuten erzählt.</span></p>
 </div></section>
 
+<section class="band" id="web" style="padding-top:0"><div class="in">
+  <div class="row" style="margin-top:0">
+    <div><span class="tag">Neu, in der Testphase</span><h2>KartLab auf iPhone und PC</h2>
+      <p>KartLab läuft jetzt auch im Browser. Du musst nichts installieren und kannst sofort loslegen, kostenlos und ohne Werbung.</p>
+      <ul><li>Am PC siehst du deine Setups und Zeiten auf dem großen Bildschirm</li><li>Einmal geladen, startet KartLab auch ohne Netz</li><li>Mit der freiwilligen Cloud-Sicherung hast du dieselben Sessions auf mehreren Geräten. Die Android-App bekommt sie mit dem nächsten Update</li><li>Alles, was hier mit „bald“ markiert ist, kannst du im Browser schon ausprobieren</li></ul>
+      <p style="margin-top:24px"><a class="btn" href="https://kartlab-app.steffenade.de/">Im Browser öffnen</a></p></div>
+    <div class="web"><div class="pc"><img src="img/web-pc.webp" loading="lazy" width="1240" height="775" alt="KartLab im Browser am PC: Beste Runde in Oppenrod, trocken 42,380 und nass 46,310 Sekunden, mit Setup"></div>
+      <div class="phone"><img src="img/web-handy.webp" loading="lazy" width="600" height="1231" alt="KartLab im Browser am Handy: Startseite mit letzter Session"></div></div>
+  </div>
+  <div class="home">
+    <div><h3>So kommt KartLab auf dein iPhone</h3>
+      <ol><li>Öffne <a href="https://kartlab-app.steffenade.de/">kartlab-app.steffenade.de</a> in Safari.</li><li>Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“.</li><li>Starte KartLab ab dann nur noch über das neue Symbol.</li></ol>
+      <p>Mach das vor den ersten Eingaben, denn das Symbol hat einen eigenen Speicher. Safari kann Daten von Webseiten löschen, die du sieben Tage nicht nutzt. Mit Cloud-Sicherung oder einer Backup-Datei hast du immer eine Kopie.</p>
+      <p>Auf dem iPhone testen wir noch. Klemmt etwas, schreib an <a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a>.</p></div>
+    <div class="code"><img src="img/qr-web.svg" width="150" height="150" alt="QR-Code zur Web-Version">Mit dem iPhone scannen</div>
+  </div>
+</div></section>
+
 <section class="band navy" id="neu"><div class="in">
   <h2>Neu in KartLab</h2>
-  <p class="lead">Das alles kommt mit dem nächsten Update in den Play Store. Hier kannst du es dir schon ansehen.</p>
+  <p class="lead">Das alles kommt mit dem nächsten Update in den Play Store. In der <a href="#web">Web-Version</a> kannst du es schon ausprobieren.</p>
   <div class="row blick">
     <div><h3>Spurweite zu schmal? Du siehst es sofort.</h3><p>Unter dem Feld steht, was in deiner Klasse erlaubt ist. Passt dein Wert nicht, wird er rot.</p><p><a href="#grenzen">Alle Grenzwerte je Klasse ansehen</a></p></div>
     <div class="frag"><figure><figcaption>Zu schmal eingestellt</figcaption><img src="img/regl-rot.webp" width="720" height="249" alt="App-Bild: Spurweite hinten 1320 mm, rot markiert, 20 mm unter Minimum 1340"></figure></div>
@@ -200,7 +225,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
   <div class="row r">
     <div><h3>Stoppuhr für bis zu drei Fahrer</h3>
       <p>Jede Runde landet direkt in der Session. Mit Sektoren siehst du, in welchem Teil der Strecke die Zeit liegt.</p>
-      <ul><li>Bis zu vier Sektoren je Runde</li><li>Runden auch über die Lautstärketasten nehmen</li><li>Farben wie in der Formel 1: Lila ist die schnellste Zeit</li></ul></div>
+      <ul><li>Bis zu vier Sektoren je Runde</li><li>Runden auch über die Lautstärketasten nehmen (Android-App)</li><li>Farben wie in der Formel 1: Lila ist die schnellste Zeit</li></ul></div>
     <div class="phone"><img src="img/stoppuhr.webp" loading="lazy" width="600" height="1231" alt="App-Bild: Laufende Stoppuhr mit zwei Fahrern, je letzte und beste Runde"></div>
   </div>
 
@@ -255,7 +280,7 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 
 <section class="band" id="testtag"><div class="in">
   <h2>Vom ersten Turn bis zum Feierabend</h2>
-  <p class="lead">Diese Funktionen sind fertig gebaut und kommen mit dem nächsten Update in den Play Store.</p>
+  <p class="lead">Diese Funktionen kommen mit dem nächsten Update in den Play Store. In der <a href="#web">Web-Version</a> sind sie schon drin.</p>
 
   <div class="row" id="turns">
     <div><span class="tag">Kommt bald</span><h3>Ein Testtag, alle Turns</h3>
@@ -311,33 +336,34 @@ footer{background:var(--navy);color:#b9c5d9;padding:44px max(5vw,20px) 56px;font
 
 <section class="band sun"><div class="in">
   <h2>Alle Funktionen</h2>
-  <p class="lead">Mit „bald“ markierte Punkte kommen mit dem nächsten Update.</p>
+  <p class="lead">Mit „bald“ markierte Punkte kommen mit dem nächsten Update in die Android-App. In der Web-Version sind sie schon drin.</p>
   <div class="all" id="all"></div>
 </div></section>
 
 <section class="band" id="fragen"><div class="in faq">
   <h2>Häufige Fragen</h2>
   <div>
-    <details open><summary>Was kostet KartLab?</summary><p>Die App ist kostenlos und enthält keine Werbung. Nur für die geplante Cloud-Sicherung fallen später voraussichtlich Kosten an. Sie ist freiwillig, und ohne deine Zustimmung zahlst du nichts.</p></details>
+    <details open><summary>Was kostet KartLab?</summary><p>Die App ist kostenlos und enthält keine Werbung. Nur für die Cloud-Sicherung fallen später voraussichtlich Kosten an. Sie ist freiwillig, und ohne deine Zustimmung zahlst du nichts.</p></details>
     <details><summary>Funktioniert die App ohne Internet?</summary><p>Ja. Nur das automatische Wetter braucht Netz, ohne Netz trägst du es von Hand ein.</p></details>
-    <details><summary>Wo liegen meine Daten?</summary><p>Auf deinem Handy. Mit dem nächsten Update kannst du freiwillig eine Cloud-Sicherung einschalten. Ein Backup speicherst du als Datei, wo du möchtest, und spielst es auf einem neuen Handy wieder ein.</p></details>
+    <details><summary>Wo liegen meine Daten?</summary><p>Auf deinem Handy. In der Android-App kannst du mit dem nächsten Update freiwillig eine Cloud-Sicherung einschalten, in der Web-Version schon jetzt. Dann liegt zusätzlich eine Kopie ohne Fotos bei Google Firebase in Frankfurt. Ein Backup speicherst du als Datei, wo du möchtest, und spielst es auf einem neuen Handy wieder ein. In der Web-Version liegen deine Daten im Browser dieses Geräts. Löschst du die Browserdaten, sind sie ohne Cloud-Sicherung oder Backup weg.</p></details>
     <details><summary>Woher kommen die Grenzwerte aus dem Reglement?</summary><p>Aus den veröffentlichten Regeln der Rotax Max Challenge, Stand 2026. Die Anzeige kommt mit dem nächsten Update. Sie ist eine Hilfe beim Einstellen. Reglements ändern sich jedes Jahr, deshalb gilt vor dem Rennen immer die aktuelle Ausschreibung deiner Serie.</p></details>
-    <details><summary>Gibt es KartLab für das iPhone?</summary><p>Nein, derzeit nur für Android ab Version 7.</p></details>
+    <details><summary>Gibt es KartLab für das iPhone?</summary><p>Ja, als Web-Version im Browser. Öffne <a href="https://kartlab-app.steffenade.de/">kartlab-app.steffenade.de</a> in Safari und leg KartLab über „Teilen“ auf den Home-Bildschirm. Die Web-Version ist noch in der Testphase. Im App Store von Apple gibt es KartLab nicht.</p></details>
+    <details><summary>Kann ich KartLab am PC nutzen?</summary><p>Ja, im Browser unter <a href="https://kartlab-app.steffenade.de/">kartlab-app.steffenade.de</a>. Deine Sessions vom Handy holst du über die Cloud-Sicherung oder eine Backup-Datei. Die Cloud-Sicherung kommt mit dem nächsten Update in die Android-App.</p></details>
     <details><summary>Meine Strecke fehlt. Was nun?</summary><p>Leg sie in der App an und übernimm deine GPS-Position. Das Layout zeichnest du mit einer GPS-Runde oder holst es aus einer Laptimer-, KML- oder GPX-Datei.</p></details>
     <details><summary>Ich habe eine Idee oder einen Fehler gefunden.</summary><p>Schreib an <a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a> oder tippe in der App auf „Feedback an den Entwickler“.</p></details>
   </div>
 </div></section>
 
 <section class="band end"><div class="in">
-  <div><h2>Bereit für den nächsten Turn?</h2><p>Lade KartLab und leg vor dem ersten Lauf deine Session an.</p></div>
+  <div><h2>Bereit für den nächsten Turn?</h2><p>Lade KartLab und leg vor dem ersten Lauf deine Session an.</p><p class="oder">iPhone oder PC? <a href="https://kartlab-app.steffenade.de/">KartLab im Browser öffnen</a></p></div>
   <a href="https://play.google.com/store/apps/details?id=com.kartlab.app"><img class="badge" src="img/google-play.png" width="478" height="142" alt="Jetzt bei Google Play"></a>
 </div></section>
 </main>
 
 <footer><div class="in">
-  <nav aria-label="Rechtliches"><a href="handbuch/index.html">Handbuch</a><a href="impressum/index.html">Impressum</a><a href="https://fsa-kartlab.github.io/kartlab-datenschutz/">Datenschutz der App</a><a href="https://fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen/">Konto löschen</a><a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a></nav>
+  <nav aria-label="Rechtliches"><a href="https://kartlab-app.steffenade.de/">Web-Version</a><a href="handbuch/index.html">Handbuch</a><a href="impressum/index.html">Impressum</a><a href="https://fsa-kartlab.github.io/kartlab-datenschutz/">Datenschutz der App</a><a href="https://fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen/">Konto löschen</a><a href="mailto:kartlab@steffenade.de">kartlab@steffenade.de</a></nav>
   <p>Namen, Zeiten und Setup-Werte in den App-Bildern sind Beispiele.</p>
-  <p>Google Play und das Google Play-Logo sind Marken von Google LLC. AiM, MyChron, Alfano und Unipro sind Marken ihrer Inhaber, KartLab steht mit ihnen in keiner Verbindung.</p>
+  <p>Google Play und das Google Play-Logo sind Marken von Google LLC. iPhone und Safari sind Marken von Apple Inc. AiM, MyChron, Alfano und Unipro sind Marken ihrer Inhaber, KartLab steht mit ihnen in keiner Verbindung.</p>
 </div></footer>
 
 <script>
@@ -370,12 +396,12 @@ const F={
 'Session und Setup':['Reifen, Fahrwerk, Motor und Vergaser in einem Formular','Eigene Felder mit Sternen auswählen','Setup kopieren oder als Basis speichern','Checkliste vor dem Start','Fotos, Fahrerfeedback und Notizen','*Testtag mit Turns','*Neue Kart-Skizze zum Antippen','*Grundeinstellung für neue Sessions'],
 'Reifen und Vermessung':['Luftdruck kalt und warm für jedes Rad','Kaltdruck-Rechner für jedes Rad','Sturz und Spur vom Sniper-Raster ablesen'],
 'Wetter':['Temperatur, Luftfeuchte und Luftdruck automatisch','Luftdichte wird berechnet'],
-'Zeiten':['Stoppuhr für drei Fahrer und vier Sektoren','Runden mit den Lautstärketasten','Bestzeiten trocken und nass','Idealrunde aus deinen besten Abschnitten','*Meldung bei neuer Streckenbestzeit','*Fehltipps unter 30 Sekunden zählen nicht'],
+'Zeiten':['Stoppuhr für drei Fahrer und vier Sektoren','Runden mit den Lautstärketasten (Android-App)','Bestzeiten trocken und nass','Idealrunde aus deinen besten Abschnitten','*Meldung bei neuer Streckenbestzeit','*Fehltipps unter 30 Sekunden zählen nicht'],
 'Laptimer':['Import von MyChron, Alfano, Unipro und CSV','Tempo, Drehzahl, G-Kräfte und Temperatur als Kurve','Zeitverlust über die Strecke'],
 'Strecken':['64 Bahnen mit Suche und Länderfilter','Layout per GPS, KML, GPX oder Laptimer','Kurven markieren und nach jeder Session bewerten','*Zusammengelegte Strecken wieder trennen'],
 'Abstimmung und Wissen':['Assistent vom Fahrverhalten zur Maßnahme','Auswertung, z. B. Hauptdüse gegen Luftdichte','Wiki mit Abstimmung, Reglement und eigenen Notizen','*Regen / Nass: Setup und Reglement','*Grenzwerte aus dem Reglement direkt im Setup'],
 'Strecke üben':['Drei Runden auf Zeit gegen deinen Geist','*Pedale für Gas und Bremse','*Lenken mit dem Daumen oder durch Neigen','*Bestenliste für alle Fahrer auf dem Handy','*Motorsound aus einer echten Kart-Aufnahme','*Zeiten auf echtem Rundenniveau','*Online-Bestenliste'],
-'Daten':['Offline nutzbar, auch ohne Konto','Backup als Datei','Export für Excel (CSV)','*Freiwillige Cloud-Sicherung']};
+'Daten':['Offline nutzbar, auch ohne Konto','Web-Version für iPhone und PC','Backup als Datei','Export für Excel (CSV)','*Freiwillige Cloud-Sicherung']};
 $('#all').innerHTML=Object.entries(F).map(([h,l])=>`<section><h3>${h}</h3><ul>${l.map(x=>(x[0]==='*'?`<li>${x.slice(1)} <span class="b">bald</span></li>`:`<li>${x}</li>`)).join('')}</ul></section>`).join('');
 }
 </script>
